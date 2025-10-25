@@ -1,0 +1,62 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+    min-height: 100vh;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+}
+
+.card {
+    background: white;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #1e40af;
+}
+
+.btn-success {
+    background-color: #16a34a;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #15803d;
+}
+
+input.form-control {
+    background-color: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+}
+
+input.form-control:focus {
+    box-shadow: 0 0 5px #38bdf8;
+    border-color: #38bdf8;
+}
+
+footer {
+    color: #64748b;
+}
+
+#strengthResult h5 {
+    font-weight: 600;
+}
+
+#strengthResult span {
+    font-size: 1.2em;
+}
